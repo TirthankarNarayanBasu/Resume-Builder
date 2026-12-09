@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #f1f4f9;
+}
+header {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header h1 {
+    margin-bottom: 8px;
+}
+.container {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+    align-items: flex-start;
+}
+.form-section,
+.preview-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+h2 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background: #243b55;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #141e30;
+}
+#resume {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    min-height: 500px;
+    color: #333;
+    overflow-wrap: anywhere;
+}
+#resume h1 {
+    color: #243b55;
+    text-align: center;
+    margin-bottom: 10px;
+}
+#previewContact {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+#resume h3 {
+    color: #243b55;
+    border-bottom: 2px solid #243b55;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+#resume p {
+    white-space: pre-line;
+    line-height: 1.6;
+}
+@media(max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+    .form-section,
+    .preview-section {
+        width: 100%;
+    }
+}
