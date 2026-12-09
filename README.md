@@ -163,8 +163,6 @@ If you like this project, don't forget to give it a ⭐ on GitHub!
 
 <div align="center">
 
-### Made with ❤️ using HTML, CSS & JavaScript
-
 **Made by Tirthankar Narayan Basu**
 
 **© 2026 Resume Builder**
