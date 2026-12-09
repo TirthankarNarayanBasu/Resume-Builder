@@ -22,6 +22,12 @@ header h1 {
     padding: 30px;
     align-items: flex-start;
 }
+footer {
+    background: #243b55;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
 .form-section,
 .preview-section {
     background: white;

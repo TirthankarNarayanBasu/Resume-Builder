@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📄 Resume Builder
+# Resume Builder
 
 ### Build Your Professional Resume in Minutes!
 
@@ -18,7 +18,7 @@ built using HTML, CSS, and JavaScript.
 
 ---
 
-## 🌟 About The Project
+## About The Project
 
 Resume Builder is a simple web-based application that helps users
 create professional resumes without any complicated software.
@@ -30,22 +30,22 @@ The project is developed using basic web technologies.
 
 ---
 
-## ✨ Features
+## Features
 
-- 📝 Easy-to-use resume creation form
-- 👤 Personal information section
-- 🎓 Education details
-- 💻 Skills section
-- 💼 Work experience
-- 🎯 Career objective
-- 👀 Resume preview
-- 📥 Download resume as PDF using Print
-- 📱 Responsive design
-- 🎨 Clean and professional interface
+-  Easy-to-use resume creation form
+-  Personal information section
+-  Education details
+-  Skills section
+-  Work experience
+-  Career objective
+-  Resume preview
+-  Download resume as PDF using Print
+-  Responsive design
+-  Clean and professional interface
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -55,7 +55,7 @@ The project is developed using basic web technologies.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 Resume-Builder/
@@ -68,7 +68,7 @@ Resume-Builder/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Follow these steps to run the project on your computer.
 
@@ -92,21 +92,21 @@ That's it! Your Resume Builder is ready.
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 Add your project screenshots here.
 
-### 🏠 Home Page
+### Home Page
 
 <!-- Add Home Page Screenshot Here -->
 
-### 📄 Resume Preview
+### Resume Preview
 
 <!-- Add Resume Preview Screenshot Here -->
 
 ---
 
-## 💡 How to Use
+##  How to Use
 
 1. Open the Resume Builder website.
 2. Enter your full name and contact details.
@@ -119,7 +119,7 @@ Add your project screenshots here.
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] Multiple professional resume templates
 - [ ] Profile picture upload
@@ -132,7 +132,7 @@ Add your project screenshots here.
 
 ---
 
-## 🎯 Project Purpose
+##  Project Purpose
 
 This project was created to practice and improve fundamental
 front-end web development skills, including:
@@ -145,7 +145,7 @@ front-end web development skills, including:
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 **Tirthankar Narayan Basu**
 
@@ -155,7 +155,7 @@ BCA Student | Web Developer
 
 ---
 
-## ⭐ Support
+## Support
 
 If you like this project, don't forget to give it a ⭐ on GitHub!
 
@@ -164,6 +164,8 @@ If you like this project, don't forget to give it a ⭐ on GitHub!
 <div align="center">
 
 ### Made with ❤️ using HTML, CSS & JavaScript
+
+**Made by Tirthankar Narayan Basu**
 
 **© 2026 Resume Builder**
 
